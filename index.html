@@ -1,0 +1,768 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Donation To Distribution | Making Donations Reach The Right Hands</title>
+
+    <meta name="description" content="A transparent donation platform connecting donors, NGOs and people in need.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="main-header">
+
+    <div class="container nav-container">
+
+        <a href="#home" class="brand">
+            <span class="brand-icon">D</span>
+            <span>
+                <strong>Donation To Distribution</strong>
+                <small>Making Donations Reach The Right Hands</small>
+            </span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#donate">Donate</a>
+            <a href="#impact">Our Impact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button type="button" class="btn btn-outline"
+                onclick="showLogin()">
+                Login
+            </button>
+          <button type="button" class="btn btn-outline"
+    onclick="showNGORegistration()">
+    NGO Registration
+          </button>
+
+            <button type="button" class="btn btn-primary"
+                onclick="showDonate()">
+                Donate Now
+            </button>
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HOME ================= -->
+
+<main>
+
+<section id="home" class="hero-section">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                ✦ Together We Can Make A Difference
+            </span>
+
+            <h1>
+                Your Kindness Can
+                <span>Change Lives.</span>
+            </h1>
+
+            <p>
+                Connect your donations with verified organizations
+                and help resources reach the people who need them most.
+                Every contribution matters.
+            </p>
+
+            <div class="hero-actions">
+
+                <button type="button" class="btn btn-primary btn-large"
+                    onclick="showDonate()">
+                    Start Donating →
+                </button>
+
+                <a href="#about" class="btn btn-light btn-large">
+                    Explore Our Mission
+                </a>
+
+            </div>
+
+            <div class="hero-trust">
+                <span>✓ Transparent process</span>
+                <span>✓ Community focused</span>
+                <span>✓ Impact driven</span>
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="hero-main-card">
+                <div class="hero-art-icon">💜</div>
+                <h3>Give Hope. Share Happiness.</h3>
+                <p>
+                    A better way to donate, distribute and create impact.
+                </p>
+
+                <div class="hero-mini-stats">
+                    <div>
+                        <strong>01</strong>
+                        <small>Donate</small>
+                    </div>
+                    <div>
+                        <strong>02</strong>
+                        <small>Connect</small>
+                    </div>
+                    <div>
+                        <strong>03</strong>
+                        <small>Distribute</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="floating-card floating-one">
+                ❤️ Give with purpose
+            </div>
+
+            <div class="floating-card floating-two">
+                🤝 Create real impact
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= IMPACT STRIP ================= -->
+
+<section class="impact-strip" id="impact">
+
+    <div class="container impact-grid">
+
+        <div>
+            <strong>Transparency</strong>
+            <span>Know where donations go</span>
+        </div>
+
+        <div>
+            <strong>Accountability</strong>
+            <span>Responsible distribution</span>
+        </div>
+
+        <div>
+            <strong>Accessibility</strong>
+            <span>Help reach more people</span>
+        </div>
+
+        <div>
+            <strong>Community</strong>
+            <span>Stronger together</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="section about-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">ABOUT OUR PLATFORM</span>
+
+            <h2>
+                Turning Generosity Into
+                <span>Real Impact.</span>
+            </h2>
+
+            <p>
+                Donation To Distribution aims to make social resource
+                management more transparent, organized and accessible.
+            </p>
+
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Our Mission</h3>
+                <p>
+                    Connect donors, NGOs and communities through a
+                    transparent donation management platform.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="feature-icon">🔍</div>
+                <h3>Our Vision</h3>
+                <p>
+                    Build trust in donations and improve the journey
+                    from contribution to distribution.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="feature-icon">🤝</div>
+                <h3>Our Commitment</h3>
+                <p>
+                    Encourage accountability, responsible management
+                    and meaningful social impact.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DONATION CATEGORIES ================= -->
+
+<section id="donate" class="section donation-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">MAKE A DIFFERENCE</span>
+
+            <h2>
+                Choose How You Want
+                <span>To Help.</span>
+            </h2>
+
+            <p>
+                Your donation can bring hope, support and opportunity
+                to someone in need.
+            </p>
+
+        </div>
+
+        <div class="donation-grid">
+
+            <article class="donation-card">
+                <div class="donation-image money-image">
+                    <span>💰</span>
+                </div>
+                <div class="donation-card-content">
+                    <h3>Money Donation</h3>
+                    <p>
+                        Support essential needs through financial
+                        contributions.
+                    </p>
+                    <button type="button" class="btn btn-primary btn-full"
+                        onclick="selectMoneyDonation('below')">
+                        Donate Below ₹500
+                    </button>
+                    <button type="button" class="btn btn-outline btn-full"
+                        onclick="selectMoneyDonation('above')">
+                        Donate ₹500 or Above
+                    </button>
+                </div>
+            </article>
+
+            <article class="donation-card">
+                <div class="donation-image clothes-image">
+                    <span>👕</span>
+                </div>
+                <div class="donation-card-content">
+                    <h3>Clothes Donation</h3>
+                    <p>
+                        Share good-quality clothes with families
+                        who need them.
+                    </p>
+                    <button type="button" class="btn btn-primary btn-full"
+                        onclick="showPhysicalDonation()">
+                        Donate Clothes
+                    </button>
+                </div>
+            </article>
+
+            <article class="donation-card">
+                <div class="donation-image food-image">
+                    <span>🍱</span>
+                </div>
+                <div class="donation-card-content">
+                    <h3>Food Donation</h3>
+                    <p>
+                        Help provide food and essential supplies
+                        to communities.
+                    </p>
+                    <button type="button" class="btn btn-primary btn-full"
+                        onclick="showPhysicalDonation()">
+                        Donate Food
+                    </button>
+                </div>
+            </article>
+
+            <article class="donation-card">
+                <div class="donation-image books-image">
+                    <span>📚</span>
+                </div>
+                <div class="donation-card-content">
+                    <h3>Books Donation</h3>
+                    <p>
+                        Give educational resources a second life
+                        by sharing them with students.
+                    </p>
+                    <button type="button" class="btn btn-primary btn-full"
+                        onclick="showPhysicalDonation()">
+                        Donate Books
+                    </button>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MONEY DONATION FORM ================= -->
+
+<section id="money-donation" class="section form-section">
+
+    <div class="container">
+
+        <div class="form-card">
+
+            <div class="section-heading">
+                <span class="eyebrow">FINANCIAL SUPPORT</span>
+                <h2>Make a Money Donation</h2>
+                <p>Enter your contribution amount below.</p>
+            </div>
+
+            <form id="donation-form">
+
+                <label for="donation-amount">
+                    Donation Amount (₹)
+                </label>
+
+                <input
+                    type="number"
+                    id="donation-amount"
+                    placeholder="Enter donation amount"
+                    min="1"
+                    required
+                >
+
+                <div id="verification-info"></div>
+
+                <button type="submit" class="btn btn-primary btn-full">
+                    Submit Donation
+                </button>
+
+                <p id="donation-message" class="form-message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PHYSICAL DONATION FORM ================= -->
+
+<section id="physical-donation" class="section form-section">
+
+    <div class="container">
+
+        <div class="form-card">
+
+            <div class="section-heading">
+                <span class="eyebrow">DONATE ESSENTIAL ITEMS</span>
+                <h2>Physical Donation</h2>
+                <p>Tell us about the items you want to donate.</p>
+            </div>
+
+            <form id="physical-donation-form">
+
+                <label for="physical-name">Your Name</label>
+                <input
+                    type="text"
+                    id="physical-name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="physical-items">Donation Items</label>
+                <textarea
+                    id="physical-items"
+                    placeholder="Example: Clothes, food, books..."
+                    required
+                ></textarea>
+
+                <label for="physical-location">Pickup Location</label>
+                <textarea
+                    id="physical-location"
+                    placeholder="Enter your complete location"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn btn-primary btn-full">
+                    Submit Physical Donation
+                </button>
+
+                <p id="physical-message" class="form-message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= LOGIN ================= -->
+<!-- NGO REGISTRATION SECTION -->
+<section id="ngo-registration" class="section">
+    <div class="section-heading">
+        <h2>NGO Registration</h2>
+        <p>Register your NGO with Donation To Distribution</p>
+    </div>
+
+    <form id="ngo-registration-form" class="donation-form">
+
+        <input type="text" id="ngo-name"
+            placeholder="NGO Name" required>
+
+        <input type="text" id="ngo-registration-number"
+            placeholder="Government Registration Number" required>
+
+        <textarea id="ngo-address"
+            placeholder="Complete NGO Address" required></textarea>
+
+        <input type="text" id="ngo-contact-name"
+            placeholder="Contact Person Name" required>
+
+        <input type="email" id="ngo-email"
+            placeholder="Email Address" required>
+
+        <input type="tel" id="ngo-mobile"
+            placeholder="Mobile Number" required>
+
+        <input type="password" id="ngo-password"
+            placeholder="Create Password (minimum 6 characters)"
+            minlength="6" required>
+
+        <button type="submit" class="btn btn-primary">
+            Register NGO
+        </button>
+
+        <p id="ngo-registration-message"></p>
+    </form>
+</section>
+<section id="login" class="section login-section">
+
+    <div class="container login-layout">
+
+        <div class="login-info">
+
+            <span class="eyebrow">WELCOME BACK</span>
+
+            <h2>
+                Together, We Make
+                <span>Change Possible.</span>
+            </h2>
+
+            <p>
+                Login to manage your donations, track distribution
+                and connect with your community.
+            </p>
+
+            <div class="login-benefit">✓ Track your donations</div>
+            <div class="login-benefit">✓ Access your dashboard</div>
+            <div class="login-benefit">✓ Stay connected</div>
+
+        </div>
+
+        <div class="form-card login-card">
+
+            <div class="section-heading">
+                <h2>Login to Your Account</h2>
+                <p>Enter your registered email and password.</p>
+            </div>
+
+            <form id="login-form">
+
+                <label for="login-email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="login-email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="login-password">Password</label>
+
+                <input
+                    type="password"
+                    id="login-password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" class="btn btn-primary btn-full">
+                    Login
+                </button>
+
+                <p id="login-message" class="form-message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DONOR DASHBOARD ================= -->
+
+<section id="dashboard" class="section dashboard-section"
+    style="display:none;">
+
+    <div class="container">
+
+        <div class="dashboard-heading">
+            <span class="eyebrow">DONOR PORTAL</span>
+            <h2>Donor Dashboard</h2>
+            <p>Manage and track your contributions.</p>
+        </div>
+
+        <div class="dashboard-panel">
+            <h3>My Donations</h3>
+            <div id="donor-donations">
+                Your donations will appear here after login.
+            </div>
+        </div>
+
+        <button type="button" class="btn btn-outline"
+            onclick="logoutUser()">
+            Logout
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= NGO DASHBOARD ================= -->
+
+<section id="ngo-dashboard" class="section dashboard-section"
+    style="display:none;">
+
+    <div class="container">
+
+        <div class="dashboard-heading">
+            <span class="eyebrow">NGO PORTAL</span>
+            <h2>NGO Dashboard</h2>
+            <p>Manage your organization and assigned donations.</p>
+        </div>
+
+        <div class="dashboard-panel">
+            <h3>Organization Verification</h3>
+            <div id="ngo-verification-status">
+                Verification information will appear here.
+            </div>
+        </div>
+
+        <div class="dashboard-panel">
+            <h3>Assigned Donations</h3>
+            <div id="ngo-donations">
+                Assigned donations will appear here.
+            </div>
+        </div>
+
+        <div class="dashboard-panel">
+            <h3>Distribution Updates</h3>
+            <div id="distribution-updates">
+                Distribution information will appear here.
+            </div>
+        </div>
+
+        <button type="button" class="btn btn-outline"
+            onclick="logoutUser()">
+            Logout
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ADMIN DASHBOARD ================= -->
+
+<section id="admin-dashboard" class="section dashboard-section"
+    style="display:none;">
+
+    <div class="container">
+
+        <div class="dashboard-heading">
+            <span class="eyebrow">ADMINISTRATION</span>
+            <h2>Admin Dashboard</h2>
+            <p>Monitor platform activity and NGO verification.</p>
+        </div>
+
+        <div class="dashboard-panel">
+            <h3>NGO Verification</h3>
+            <div id="admin-ngos">
+                NGO verification records will appear here.
+            </div>
+        </div>
+
+        <div class="dashboard-panel">
+            <h3>Donation Monitoring</h3>
+            <div id="admin-donations">
+                Donation records will appear here.
+            </div>
+        </div>
+
+        <button type="button" class="btn btn-outline"
+            onclick="logoutUser()">
+            Logout
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TEAM SECTION ================= -->
+
+<section id="team" class="section team-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="eyebrow">MEET OUR TEAM</span>
+
+            <h2>
+                The People Behind
+                <span>The Mission.</span>
+            </h2>
+        </div>
+
+        <div class="team-grid">
+
+            <!-- Md Adil -->
+            <div class="team-card">
+                <img
+                    src="https://selliecsrjevkfnbadwp.supabase.co/storage/v1/object/public/website-image/adil.jpg"
+                    alt="Md Adil"
+                    style="width:100%; height:240px; object-fit:cover; border-radius:16px;"
+                >
+                <h3>Md Adil</h3>
+                <p>Founder & Director</p>
+                <small>MBA</small>
+            </div>
+
+            <!-- Rudransh Gupta -->
+            <div class="team-card">
+                <img
+                    src="https://selliecsrjevkfnbadwp.supabase.co/storage/v1/object/public/website-image/rudransh.jpg"
+                    alt="Rudransh Gupta"
+                    style="width:100%; height:240px; object-fit:cover; border-radius:16px;"
+                >
+                <h3>Rudransh Gupta</h3>
+                <p>Co-founder</p>
+                <small>MBA</small>
+            </div>
+
+            <!-- Bipin Kumar -->
+            <div class="team-card">
+                <img
+                    src="https://selliecsrjevkfnbadwp.supabase.co/storage/v1/object/public/website-image/bipin.png"
+                    alt="Bipin Kumar"
+                    style="width:100%; height:240px; object-fit:cover; border-radius:16px;"
+                >
+                <h3>Bipin Kumar</h3>
+                <p>Technical Head</p>
+                <small>BCA</small>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="main-footer">
+
+    <div class="container footer-content">
+
+        <div>
+            <a href="#home" class="brand footer-brand">
+                <span class="brand-icon">D</span>
+                <span>
+                    <strong>Donation To Distribution</strong>
+                    <small>Making Donations Reach The Right Hands.</small>
+                </span>
+            </a>
+
+            <p>
+                Connecting generosity with real needs through
+                transparent and responsible distribution.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#donate">Donate</a>
+            <a href="#team">Our Team</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Portals</h3>
+            <a href="#login" onclick="showLogin()">Donor Login</a>
+            <a href="#login" onclick="showLogin()">NGO Login</a>
+            <a href="#login" onclick="showLogin()">Admin Login</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Donation To Distribution. All rights reserved.
+    </div>
+
+</footer>
+
+
+<!-- ================= SUPABASE ================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- Existing Supabase configuration and application logic -->
+<script src="script.js"></script>
+
+</body>
+</html>
